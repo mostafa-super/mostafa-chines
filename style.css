@@ -41,7 +41,7 @@
   font-size: 160px;
   font-weight: 600;
   font-family: 'Orbitron', sans-serif;
-  background: linear-gradient(90deg, red, #ffd166, white ,gold ,red );
+  background: linear-gradient(90deg,rgb(131, 0, 0), red, #ffd166,gold ,red,rgb(131, 0, 0) );
   background-size: 200% auto;
   -webkit-background-clip: text;
   background-clip: text;
